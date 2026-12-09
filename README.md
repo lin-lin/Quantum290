@@ -23,7 +23,7 @@
 | 9 | 11/20 | Lin Lin | Adiabatic theorem in subspaces | |
 |10|11/27|Thanksgiving break, no seminar||
 | 11|  12/4 | Seonggeun Park & Yanqiao Wang | Seonggeun: Quantum memory at nonzero temperature in a thermodynamically trivial system & Yanqiao: Linear Combinations of Hermitian Matrices| [paper](https://www.nature.com/articles/s41467-024-55570-7) [paper](https://arxiv.org/abs/2607.25812) |
-| 12 | 12/11 | | |
+| 12 | 12/11 | No seminar | |
 ### 📃 Topics of Previous Talks
 
  2026 Fall
